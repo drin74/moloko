@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Молоко, сливки и сиропы для кофеен Твери — ИП Млеко Анна Дмитриевна</title>
+    <meta name="description"
+        content="Поставки молока, сливок и сиропов для кофеен Твери. Более 10 лет на рынке, бесплатная доставка, постоплата, более 20 позиций.">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ШАПКА (закреплена) -->
+    <header class="header">
+        <div class="container header__row">
+            <a class="logo" href="#top">
+                <img src="img/logo.svg" alt="Логотип: кот с бутылкой молока" width="44" height="47">
+                <span class="logo__text">
+                    <b><span class="only-desk">ИП Млеко Анна Дмитриевна</span><span class="only-mob">ИП Млеко</span></b>
+                    <small>Молоко, сливки и сиропы для кофеен Твери</small>
+                </span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#about">О компании</a>
+                <a href="#goods">Ассортимент</a>
+                <a href="#steps">Как работаем</a>
+                <a href="#delivery">Доставка</a>
+                <a href="#faq">Вопросы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="header__actions">
+                <!-- Заглушка: замените телефон на реальный -->
+                <a class="phone" href="tel:+79001234567">
+                    <span class="phone__full">+7 (900) 123-45-67</span><span class="phone__short">📞</span>
+                </a>
+                <a class="icon-btn" href="https://wa.me/79001234567" target="_blank" rel="noopener"
+                    aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24" width="19" height="19">
+                        <path fill="#25D366"
+                            d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5 13.5c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6s.6-1.8.9-2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.7.9-.5 1.2.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .8-.2 1.4Z" />
+                    </svg>
+                </a>
+                <a class="icon-btn icon-tg" href="https://t.me/mleko_tver" target="_blank" rel="noopener"
+                    aria-label="Telegram">
+                    <svg viewBox="0 0 24 24" width="19" height="19">
+                        <path fill="#2AABEE"
+                            d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.6 6.8-1.6 7.6c-.1.5-.4.7-1 .4l-2.5-1.9-1.2 1.2c-.1.1-.3.3-.6.3l.2-2.6 4.8-4.3c.2-.2 0-.3-.3-.1l-5.9 3.7-2.5-.8c-.6-.2-.6-.6.1-.8l9.9-3.8c.5-.2.9.1.6 1.1Z" />
+                    </svg>
+                </a>
+                <a class="btn btn--head" href="#contacts">Оставить заявку</a>
+                <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ГЛАВНЫЙ ЭКРАН -->
+        <section class="hero">
+            <div class="container hero__row">
+                <div>
+                    <h1>Свежее молоко, сливки и сиропы для кофеен <mark>Твери</mark></h1>
+                    <p class="hero__sub">Более 10 лет поставляем продукцию заведениям города. Бесплатная доставка,
+                        удобная постоплата и ассортимент более чем из 20 позиций.</p>
+                    <div class="hero__btns">
+                        <a class="btn" href="#contacts">Оставить заявку</a>
+                        <a class="btn btn--green" href="https://wa.me/79001234567" target="_blank"
+                            rel="noopener">Написать в WhatsApp</a>
+                    </div>
+                    <ul class="badges">
+                        <li>🚚 Бесплатная доставка</li>
+                        <li>💳 Постоплата</li>
+                        <li>📦 Более 20 позиций</li>
+                        <li>⭐ 10 лет на рынке</li>
+                    </ul>
+                </div>
+                <img class="hero__img" src="img/hero.svg" alt="Котик обнимает бутылку молока рядом со стаканом кофе"
+                    width="460" height="360">
+            </div>
+        </section>
+
+        <!-- О КОМПАНИИ -->
+        <section class="section" id="about">
+            <div class="container about">
+                <!-- Замените этот блок на <img src="img/anna.jpg" alt="Анна Дмитриевна Млеко" class="photo"> -->
+                <div class="photo">📷<span>Место для фото Анны Дмитриевны</span></div>
+                <div>
+                    <h2>Личный подход к каждой кофейне</h2>
+                    <p>Меня зовут Анна Дмитриевна Млеко. Уже более 10 лет я помогаю кофейням Твери получать качественное
+                        молоко, сливки и сиропы для приготовления кофе и других напитков.</p>
+                    <p>Я привожу продукцию с заводов-изготовителей и развожу её по 20 кофейням города. Работаю
+                        прозрачно, внимательно отношусь к потребностям каждого заведения и стараюсь сделать поставки
+                        максимально удобными.</p>
+                    <p class="sign">С заботой о вашей кофейне, Анна Млеко 🐾</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРЕИМУЩЕСТВА -->
+        <section class="section section--cream">
+            <div class="container">
+                <h2>Почему с нами удобно работать</h2>
+                <div class="cards">
+                    <div class="card"><span class="card__icon">🏅</span>
+                        <h3>Более 10 лет опыта</h3>
+                        <p>Надёжный поставщик с пониманием потребностей кофеен.</p>
+                    </div>
+                    <div class="card"><span class="card__icon">🚚</span>
+                        <h3>Бесплатная доставка</h3>
+                        <p>Привозим заказ по Твери без дополнительной платы.</p>
+                    </div>
+                    <div class="card"><span class="card__icon">💳</span>
+                        <h3>Постоплата</h3>
+                        <p>Удобный формат расчётов для постоянных партнёров.</p>
+                    </div>
+                    <div class="card"><span class="card__icon">📦</span>
+                        <h3>Более 20 позиций</h3>
+                        <p>Молоко, сливки и сиропы для кофе — всё в одном заказе.</p>
+                    </div>
+                    <div class="card"><span class="card__icon">🏭</span>
+                        <h3>Прямые поставки с заводов</h3>
+                        <p>Продукция привозится напрямую от производителей.</p>
+                    </div>
+                    <div class="card"><span class="card__icon">🤝</span>
+                        <h3>Индивидуальный подход</h3>
+                        <p>Подберём ассортимент под меню и объёмы заведения.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- АССОРТИМЕНТ: 4 категории × 4 карточки -->
+        <section class="section" id="goods">
+            <div class="container">
+                <h2>Ассортимент</h2>
+                <p class="muted">Цены не публикуем — они зависят от объёма и графика поставок. Нажмите «Заказать», и мы
+                    подготовим предложение.</p>
+
+                <h3>Молоко</h3>
+                <div class="goods">
+                    <article class="good"><img src="img/milk.svg" alt="Молоко 3,2%" width="200" height="200">
+                        <h4>Молоко 3,2%</h4>
+                        <p>«Тверская бурёнка» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Молоко 3,2% «Тверская бурёнка», 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/milk.svg" alt="Молоко 2,5%" width="200" height="200">
+                        <h4>Молоко 2,5%</h4>
+                        <p>«Тверская бурёнка» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Молоко 2,5% «Тверская бурёнка», 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/milk.svg" alt="Молоко отборное" width="200" height="200">
+                        <h4>Молоко отборное 3,4–4,2%</h4>
+                        <p>«Утренняя ферма» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Молоко отборное 3,4–4,2% «Утренняя ферма», 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/milk.svg" alt="Молоко безлактозное" width="200" height="200">
+                        <h4>Молоко безлактозное 1,5%</h4>
+                        <p>«Лёгкая ферма» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Молоко безлактозное 1,5% «Лёгкая ферма», 1 л">Заказать</button>
+                    </article>
+                </div>
+
+                <h3>Сливки</h3>
+                <div class="goods">
+                    <article class="good"><img src="img/cream.svg" alt="Сливки 10%" width="200" height="200">
+                        <h4>Сливки 10%</h4>
+                        <p>«Утренняя ферма» · 0,5 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Сливки 10% «Утренняя ферма», 0,5 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/cream.svg" alt="Сливки 22%" width="200" height="200">
+                        <h4>Сливки 22%</h4>
+                        <p>«Утренняя ферма» · 0,5 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Сливки 22% «Утренняя ферма», 0,5 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/cream.svg" alt="Сливки 33%" width="200" height="200">
+                        <h4>Сливки 33% для взбивания</h4>
+                        <p>«Creamy Cat» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Сливки 33% для взбивания «Creamy Cat», 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/cream.svg" alt="Сливки порционные" width="200" height="200">
+                        <h4>Сливки порционные 10%</h4>
+                        <p>«Мурка-cream» · 10 × 10 мл</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Сливки порционные 10% «Мурка-cream», 10 × 10 мл">Заказать</button>
+                    </article>
+                </div>
+
+                <h3>Сиропы для кофе</h3>
+                <div class="goods">
+                    <article class="good"><img src="img/syrup.svg" alt="Сироп Ваниль" width="200" height="200">
+                        <h4>Сироп «Ваниль»</h4>
+                        <p>SweetPaw · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order" data-product="Сироп «Ваниль» SweetPaw, 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/syrup.svg" alt="Сироп Карамель" width="200" height="200">
+                        <h4>Сироп «Карамель»</h4>
+                        <p>SweetPaw · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order" data-product="Сироп «Карамель» SweetPaw, 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/syrup.svg" alt="Сироп Лесной орех" width="200" height="200">
+                        <h4>Сироп «Лесной орех»</h4>
+                        <p>SweetPaw · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Сироп «Лесной орех» SweetPaw, 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/syrup.svg" alt="Сироп Солёная карамель" width="200"
+                            height="200">
+                        <h4>Сироп «Солёная карамель»</h4>
+                        <p>SweetPaw · 0,7 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Сироп «Солёная карамель» SweetPaw, 0,7 л">Заказать</button>
+                    </article>
+                </div>
+
+                <h3>Растительное молоко</h3>
+                <div class="goods">
+                    <article class="good"><img src="img/plant.svg" alt="Овсяное молоко" width="200" height="200">
+                        <h4>Овсяное молоко Barista</h4>
+                        <p>«OatMeow» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Овсяное молоко Barista «OatMeow», 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/plant.svg" alt="Кокосовое молоко" width="200" height="200">
+                        <h4>Кокосовое молоко</h4>
+                        <p>«CocoCat» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Кокосовое молоко «CocoCat», 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/plant.svg" alt="Миндальное молоко" width="200" height="200">
+                        <h4>Миндальное молоко</h4>
+                        <p>«Almond&amp;Co» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order"
+                            data-product="Миндальное молоко «Almond&amp;Co», 1 л">Заказать</button>
+                    </article>
+                    <article class="good"><img src="img/plant.svg" alt="Соевое молоко" width="200" height="200">
+                        <h4>Соевое молоко</h4>
+                        <p>«SoyMeow» · 1 л</p><span class="price">Цена по запросу</span><button
+                            class="btn btn--small order" data-product="Соевое молоко «SoyMeow», 1 л">Заказать</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- КАК МЫ РАБОТАЕМ -->
+        <section class="section section--cream" id="steps">
+            <div class="container">
+                <h2>Как мы работаем</h2>
+                <ol class="steps">
+                    <li><span>📩</span><b>Заявка</b>
+                        <p>Клиент оставляет заявку или пишет в мессенджер.</p>
+                    </li>
+                    <li><span>☕</span><b>Обсуждение</b>
+                        <p>Согласуем ассортимент, объёмы и график поставок.</p>
+                    </li>
+                    <li><span>📦</span><b>Заказ</b>
+                        <p>Формируем заказ под меню вашего заведения.</p>
+                    </li>
+                    <li><span>🚚</span><b>Доставка</b>
+                        <p>Бесплатно привозим продукцию в кофейню.</p>
+                    </li>
+                    <li><span>💳</span><b>Постоплата</b>
+                        <p>Оплата после поставки — удобно и прозрачно.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ДОСТАВКА И ОПЛАТА -->
+        <section class="section" id="delivery">
+            <div class="container delivery">
+                <div>
+                    <h2>Доставка и оплата</h2>
+                    <p class="delivery__big">Доставка по Твери — <b>бесплатно</b>.<br>Оплата — <b>постоплата</b>.</p>
+                </div>
+                <ul>
+                    <li>✅ Доставка по согласованному графику.</li>
+                    <li>✅ Возможны регулярные поставки для кофеен.</li>
+                    <li>✅ Минимальный объём и условия уточняются индивидуально.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ПАРТНЁРЫ -->
+        <section class="section section--cream center">
+            <div class="container">
+                <h2>Уже поставляем продукцию в 20 кофеен Твери</h2>
+                <ul class="partners">
+                    <li>«Кот и кофе»</li>
+                    <li>«Мурр-капучино»</li>
+                    <li>«Зёрнышко»</li>
+                    <li>«Пенка»</li>
+                    <li>Кофе-поинт «Лапка»</li>
+                    <li>«Тёплый латте»</li>
+                </ul>
+                <p class="muted small">* Названия заведений — заглушки; логотипы реальных партнёров размещаются только с
+                    их согласия.</p>
+            </div>
+        </section>
+
+        <!-- ЧАСТЫЕ ВОПРОСЫ (аккордеон без JS) -->
+        <section class="section" id="faq">
+            <div class="container container--narrow">
+                <h2>Частые вопросы</h2>
+                <details>
+                    <summary>Какая минимальная сумма заказа?</summary>
+                    <p>Минимальный объём обсуждаем индивидуально — он зависит от района доставки и графика поставок.
+                        Напишите нам, подберём удобный вариант.</p>
+                </details>
+                <details>
+                    <summary>Как часто осуществляется доставка?</summary>
+                    <p>По согласованному графику: большинству партнёров привозим продукцию 2–3 раза в неделю, возможны
+                        ежедневные поставки.</p>
+                </details>
+                <details>
+                    <summary>Работаете ли вы с новыми кофейнями?</summary>
+                    <p>Да! Поможем стартовать: подберём базовый набор продукции и небольшие объёмы, чтобы вы не
+                        замораживали деньги в запасах.</p>
+                </details>
+                <details>
+                    <summary>Можно ли заказать только молоко или только сиропы?</summary>
+                    <p>Конечно. Заказ собирается свободно: берите только те позиции, которые нужны вашему меню.</p>
+                </details>
+                <details>
+                    <summary>Какие условия постоплаты?</summary>
+                    <p>Оплата после поставки по договорённости. Для постоянных партнёров доступны удобные сроки
+                        отсрочки.</p>
+                </details>
+                <details>
+                    <summary>Как оставить заявку?</summary>
+                    <p>Заполните форму на сайте, напишите в WhatsApp или Telegram либо позвоните — ответим в течение
+                        рабочего дня.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ И ФОРМА -->
+        <section class="section section--cream" id="contacts">
+            <div class="container contacts">
+                <div class="contact-card">
+                    <h2>Контакты</h2>
+                    <p><b>Анна Дмитриевна Млеко</b></p>
+                    <ul><!-- Заглушки: замените на реальные данные -->
+                        <li>Телефон: <a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+                        <li>WhatsApp: <a href="https://wa.me/79001234567" target="_blank" rel="noopener">написать</a>
+                        </li>
+                        <li>Telegram: <a href="https://t.me/mleko_tver" target="_blank" rel="noopener">@mleko_tver</a>
+                        </li>
+                        <li>E-mail: <a href="mailto:hello@mleko-tver.ru">hello@mleko-tver.ru</a></li>
+                        <li>Город: Тверь</li>
+                    </ul>
+                    <details>
+                        <summary>Реквизиты ИП</summary>
+                        <p class="small">ИП Млеко Анна Дмитриевна · ИНН 695000000000 · ОГРНИП 324690000000000 · р/с
+                            40802810100000000001 · БИК 044525225 · к/с 30101810400000000225 · ПАО «Пример-Банк»</p>
+                    </details>
+                </div>
+                <form class="form" id="form">
+                    <h2>Оставить заявку</h2>
+                    <label>Имя *<input name="name" required placeholder="Как к вам обращаться"></label>
+                    <label>Телефон *<input name="phone" type="tel" required placeholder="+7 (___) ___-__-__"></label>
+                    <label>Название кофейни или заведения (необязательно)<input name="place"
+                            placeholder="Необязательно"></label>
+                    <label>Комментарий<textarea name="comment" id="comment" rows="3"
+                            placeholder="Например: интересует молоко и сиропы"></textarea></label>
+                    <label class="check"><input type="checkbox" required><span>Согласен на обработку персональных данных
+                            (политика конфиденциальности)</span></label>
+                    <button class="btn" type="submit">Отправить заявку</button>
+                    <p class="form-ok" id="formOk" hidden>Мяу! Заявка отправлена 🐾 Анна свяжется с вами в течение
+                        рабочего дня.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© <span id="year">2026</span> ИП Млеко Анна Дмитриевна · Молоко, сливки и сиропы для кофеен Твери</p>
+            <p class="small">Учебный проект: контакты, реквизиты и названия заведений — демонстрационные заглушки.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

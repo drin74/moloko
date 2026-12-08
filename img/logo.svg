@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 224">
+  <g stroke="#3B2A20" stroke-width="6" fill="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="26" y="6" width="54" height="14" rx="7"/>
+    <path d="M36 20v30c0 14-14 22-14 40v104c0 14 10 20 24 20h16c14 0 24-6 24-20V90c0-18-14-26-14-40V20Z"/>
+    <path d="M118 76c-16 18-24 52-18 82 6 32 30 50 56 46 26-4 38-28 34-58-4-32-16-54-32-72-14-8-30-8-40 2Z"/>
+    <path d="M120 92c-16 2-26 6-34 12-7 5-7 13 0 16 8 4 22 0 34-6Z"/>
+    <path d="M122 130c-14 3-24 7-32 13-7 5-6 13 1 16 8 3 21-2 31-9Z"/>
+    <path d="M104 172c-12-2-22 6-20 16 2 9 13 12 22 7 8-5 9-15 2-21Z"/>
+    <path d="M152 148c-14 8-20 22-15 36" fill="none"/>
+    <path d="M180 196c14 6 22-4 14-13-5-6-13-6-18 0" fill="none"/>
+    <path d="M106 50c0-12 4-21 11-27l-6-18 26 11c4-1 10-1 14 0l26-11-6 18c7 6 11 15 11 27 0 20-17 32-38 32s-38-12-38-32Z"/>
+    <path d="M112 54 88 48M112 60 88 62M114 66 92 74M176 54l22-6M176 60l22 2M174 66l22 8" stroke-width="3.5" fill="none"/>
+  </g>
+  <g fill="#3B2A20"><circle cx="130" cy="48" r="4.5"/><circle cx="158" cy="48" r="4.5"/><path d="M139 58h10l-5 7Z"/></g>
+  <g fill="#F3B8A5" opacity=".8"><circle cx="119" cy="61" r="5"/><circle cx="169" cy="61" r="5"/></g>
+  <text x="30" y="152" font-family="cursive" font-size="34" font-weight="700" fill="#3B2A20" transform="rotate(-6 52 146)">milk</text>
+</svg>
