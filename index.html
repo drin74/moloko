@@ -6,9 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Молоко и сиропы для кофеен Твери — ИП Млеко</title>
     <link rel="stylesheet" href="css/style.css">
+
+
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+    <script src="js/jquery.maskedinput.js"></script>
+
+
 </head>
 
 <body>
+
+<script src="js/jquery.maskedinput.js" ></script>
 
     <!-- Контейнер для снега -->
     <div id="snow-container"></div>
@@ -277,7 +285,10 @@
                         </label>
                         <label>
                             Телефон *
-                            <input type="tel" name="phone" required placeholder="79001234567" pattern="[0-9]+" inputmode="numeric">
+                            <input type="text" class="mask-phone form-control" placeholder="Номер телефона">
+                            <script>
+                                $('.mask-phone').mask('+7 (999) 999-99-99');
+                            </script>
                         </label>
                         <label>
                             Название кофейни (необязательно)
